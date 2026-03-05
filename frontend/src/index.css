@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-jungleGreen: #1B4332;
+  --color-coffeeDark: #3B1A08;
+  --color-parchment: #F5E6C8;
+  --color-harvestGold: #C8860A;
+  --color-leafGreen: #52B788;
+
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-parchment text-coffeeDark font-sans;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-serif {
+    @apply font-serif;
+  }
+}
+
+.hacienda-card {
+  @apply bg-white border-2 border-coffeeDark/10 rounded-xl overflow-hidden shadow-lg transition-transform hover:-translate-y-1;
+}
+
+.btn-primary {
+  @apply bg-jungleGreen text-white px-6 py-2 rounded-lg font-semibold hover:bg-leafGreen transition-colors;
+}
+
+.btn-secondary {
+  @apply bg-harvestGold text-white px-6 py-2 rounded-lg font-semibold hover:bg-orange-600 transition-colors;
+}
